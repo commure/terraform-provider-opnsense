@@ -16,7 +16,7 @@ permissions:
 
 jobs:
   delete-cache:
-    runs-on: ubuntu-latest
+    runs-on: commure-rops-4c8g
     steps:
       - name: Delete stale OPNsense image caches
         run: |
