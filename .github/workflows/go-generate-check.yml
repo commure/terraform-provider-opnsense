@@ -14,7 +14,7 @@ permissions:
 jobs:
   check-go-generate:
     name: Ensure go generate is up to date
-    runs-on: ubuntu-latest
+    runs-on: commure-rops-4c8g
 
     steps:
       - name: Checkout code

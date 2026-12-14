@@ -20,7 +20,7 @@ permissions:
 
 jobs:
   detect-changes:
-    runs-on: ubuntu-latest
+    runs-on: commure-rops-4c8g
     outputs:
       packages: ${{ steps.detect.outputs.packages }}
     steps:
